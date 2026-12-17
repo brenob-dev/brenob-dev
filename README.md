@@ -53,16 +53,6 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="48" alt="VS Code"/>
 </p>
 
-<h2 align="center">Atualmente Estudando </h2>
-
-<p align="center">
-   React e desenvolvimento de aplicações
-  <br>
-   Fundamentos de análise de dados
-  <br>
-   SQL e modelagem de banco de dados
-</p>
-
 <h2 align="center">Projetos </h2>
 
 <p align="center">
