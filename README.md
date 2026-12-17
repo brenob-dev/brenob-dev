@@ -1,66 +1,113 @@
-#  Olá! Eu sou o Breno Barbosa
+ <h1 align="center">👋 Olá! Eu sou Breno Barbosa</h1>
 
-### Estudante de Análise e Desenvolvimento de Sistemas
+<h3 align="center">💻 Estudante de Análise e Desenvolvimento de Sistemas</h3>
 
-Sou estudante de Análise e Desenvolvimento de Sistemas (ADS), interessado em tecnologia, desenvolvimento de software e análise de dados.
+<p align="center">
+  Desenvolvedor em formação, interessado em Desenvolvimento Front-End e Análise de Dados.
+  <br>
+  Sempre buscando aprender, desenvolver projetos e evoluir na área de tecnologia.
+</p>
 
-Atualmente, estou desenvolvendo projetos pessoais e acadêmicos para aprimorar meus conhecimentos em programação, banco de dados e desenvolvimento de aplicações.
+<p align="center">
+  🟢 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+</p>
 
-Tenho interesse em aprender, resolver problemas e transformar ideias em soluções utilizando tecnologia.
+## 🟢 Sobre mim
 
----
+<p align="center">
+  Sou estudante de Análise e Desenvolvimento de Sistemas (ADS), apaixonado por tecnologia e desenvolvimento de software.
+  <br><br>
+  Tenho interesse em Desenvolvimento Front-End e Análise de Dados, buscando ampliar meus conhecimentos em programação, banco de dados e soluções tecnológicas.
+  <br><br>
+  Atualmente, desenvolvo projetos pessoais e acadêmicos para colocar meus conhecimentos em prática.
+</p>
 
-##  Tecnologias e ferramentas
+## 🟢 Tecnologias e ferramentas
 
-### Desenvolvimento Front-End
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+<h3 align="center">Front-End</h3>
 
-### Banco de Dados e Programação
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="48" alt="HTML5"/>
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="48" alt="CSS3"/>
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="48" alt="JavaScript"/>
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="48" alt="React"/>
+</p>
 
-### Ferramentas
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VSCode](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+<h3 align="center">Banco de dados e programação</h3>
 
----
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="48" alt="PostgreSQL"/>
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="48" alt="C Sharp"/>
+</p>
 
-## 📚 Atualmente estudando
+<h3 align="center">Ferramentas</h3>
 
-- Desenvolvimento de aplicações com React.
-- SQL e modelagem de banco de dados.
-- PostgreSQL.
-- Fundamentos de análise de dados.
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="48" alt="Git"/>
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="48" alt="GitHub"/>
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="48" alt="VS Code"/>
+</p>
 
----
+## 🟢 Atualmente estudando
 
-## Projetos
+<p align="center">
+  📚 React e desenvolvimento de aplicações
+  <br>
+  📊 Fundamentos de análise de dados
+  <br>
+  🗄️ SQL e modelagem de banco de dados
+  <br>
+  💻 Programação com C#
+</p>
 
-Aqui compartilho projetos pessoais, acadêmicos e exercícios desenvolvidos durante minha jornada de aprendizado.
+## 🟢 Projetos
 
-🔗 [Confira meus repositórios](https://github.com/brenob-dev?tab=repositories)
+<p align="center">
+  Aqui compartilho projetos pessoais, acadêmicos e exercícios desenvolvidos durante minha jornada de aprendizado.
+  <br><br>
+  <a href="https://github.com/brenob-dev?tab=repositories">
+    <strong>Conheça meus repositórios →</strong>
+  </a>
+</p>
 
----
+## 🟢 Objetivos
 
-## Objetivos
+<p align="center">
+  🚀 Evoluir minhas habilidades em desenvolvimento de software.
+  <br>
+  📊 Aprimorar conhecimentos em análise de dados.
+  <br>
+  💡 Desenvolver aplicações e projetos práticos.
+  <br>
+  🎯 Conquistar uma oportunidade na área de tecnologia.
+</p>
 
-- Evoluir minhas habilidades em desenvolvimento Front-End.
-- Aprimorar meus conhecimentos em banco de dados.
-- Desenvolver projetos envolvendo análise de dados.
-- Construir aplicações completas e funcionais.
-- Conquistar uma oportunidade profissional na área de tecnologia.
+## 🟢 Onde me encontrar
 
----
+<p align="center">
+  <a href="https://github.com/brenob-dev">
+    <img src="https://cdn.simpleicons.org/github/FFFFFF" height="38" alt="GitHub"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/breno-barbosa-bb44571a0/">
+    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" height="38" alt="LinkedIn"/>
+  </a>
+</p>
 
-## 📫 Onde me encontrar
+<p align="center">
+  <a href="https://github.com/brenob-dev">GitHub</a>
+  &nbsp;&nbsp; | &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/breno-barbosa-bb44571a0/">LinkedIn</a>
+</p>
 
-<a href="https://github.com/brenob-dev">
-  <img src="https://img.shields.io/badge/GitHub-brenob--dev-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/breno-barbosa-bb44571a0/">
-  <img src="https://img.shields.io/badge/LinkedIn-Breno%20Barbosa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
----
+<p align="center">
+  🟢 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  <br><br>
+  <strong>💚 Sempre aprendendo, praticando e evoluindo!</strong>
+</p>
