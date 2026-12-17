@@ -9,10 +9,10 @@
 </p>
 
 <p align="center">
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 </p>
 
-##  Sobre mim
+<h2 align="center">Sobre mim </h2>
 
 <p align="center">
   Sou estudante de Análise e Desenvolvimento de Sistemas (ADS), apaixonado por tecnologia e desenvolvimento de software.
@@ -22,7 +22,7 @@
   Atualmente, desenvolvo projetos pessoais e acadêmicos para colocar meus conhecimentos em prática.
 </p>
 
-##  Tecnologias e ferramentas
+<h2 align="center">Tecnologias e Ferramentas </h2>
 
 <h3 align="center">Front-End</h3>
 
@@ -41,7 +41,6 @@
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="48" alt="PostgreSQL"/>
   &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="48" alt="C Sharp"/>
 </p>
 
 <h3 align="center">Ferramentas</h3>
@@ -54,7 +53,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="48" alt="VS Code"/>
 </p>
 
-##  Atualmente estudando
+<h2 align="center">Atualmente Estudando </h2>
 
 <p align="center">
    React e desenvolvimento de aplicações
@@ -64,7 +63,7 @@
    SQL e modelagem de banco de dados
 </p>
 
-##  Projetos
+<h2 align="center">Projetos </h2>
 
 <p align="center">
   Aqui compartilho projetos pessoais, acadêmicos e exercícios desenvolvidos durante minha jornada de aprendizado.
@@ -74,26 +73,14 @@
   </a>
 </p>
 
-##  Onde me encontrar
-
-<p align="center">
-  <a href="https://github.com/brenob-dev">
-    <img src="https://cdn.simpleicons.org/github/FFFFFF" height="38" alt="GitHub"/>
+<div align="center">
+  <h2>Onde me encontrar</h2>
+  <a href="https://github.com/SEU_USUARIO" target="_blank">
+    <img src="https://skillicons.dev/icons?i=github" width="42" height="42" alt="GitHub" />
   </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/breno-barbosa-bb44571a0/">
-    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" height="38" alt="LinkedIn"/>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/breno-barbosa-bb44571a0/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="42" height="42" alt="LinkedIn" />
   </a>
-</p>
+</div>
 
-<p align="center">
-  <a href="https://github.com/brenob-dev">GitHub</a>
-  &nbsp;&nbsp; | &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/breno-barbosa-bb44571a0/">LinkedIn</a>
-</p>
-
-<p align="center">
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-  <br><br>
-  <strong> Sempre aprendendo, praticando e evoluindo!</strong>
-</p>
