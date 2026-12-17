@@ -1,6 +1,6 @@
- <h1 align="center">👋 Olá! Eu sou Breno Barbosa</h1>
+ <h1 align="center"> Olá! Eu sou Breno Barbosa</h1>
 
-<h3 align="center">💻 Estudante de Análise e Desenvolvimento de Sistemas</h3>
+<h3 align="center"> Estudante de Análise e Desenvolvimento de Sistemas</h3>
 
 <p align="center">
   Desenvolvedor em formação, interessado em Desenvolvimento Front-End e Análise de Dados.
@@ -9,10 +9,10 @@
 </p>
 
 <p align="center">
-  🟢 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 </p>
 
-## 🟢 Sobre mim
+##  Sobre mim
 
 <p align="center">
   Sou estudante de Análise e Desenvolvimento de Sistemas (ADS), apaixonado por tecnologia e desenvolvimento de software.
@@ -22,7 +22,7 @@
   Atualmente, desenvolvo projetos pessoais e acadêmicos para colocar meus conhecimentos em prática.
 </p>
 
-## 🟢 Tecnologias e ferramentas
+##  Tecnologias e ferramentas
 
 <h3 align="center">Front-End</h3>
 
@@ -54,19 +54,17 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="48" alt="VS Code"/>
 </p>
 
-## 🟢 Atualmente estudando
+##  Atualmente estudando
 
 <p align="center">
-  📚 React e desenvolvimento de aplicações
+   React e desenvolvimento de aplicações
   <br>
-  📊 Fundamentos de análise de dados
+   Fundamentos de análise de dados
   <br>
-  🗄️ SQL e modelagem de banco de dados
-  <br>
-  💻 Programação com C#
+   SQL e modelagem de banco de dados
 </p>
 
-## 🟢 Projetos
+##  Projetos
 
 <p align="center">
   Aqui compartilho projetos pessoais, acadêmicos e exercícios desenvolvidos durante minha jornada de aprendizado.
@@ -76,19 +74,7 @@
   </a>
 </p>
 
-## 🟢 Objetivos
-
-<p align="center">
-  🚀 Evoluir minhas habilidades em desenvolvimento de software.
-  <br>
-  📊 Aprimorar conhecimentos em análise de dados.
-  <br>
-  💡 Desenvolver aplicações e projetos práticos.
-  <br>
-  🎯 Conquistar uma oportunidade na área de tecnologia.
-</p>
-
-## 🟢 Onde me encontrar
+##  Onde me encontrar
 
 <p align="center">
   <a href="https://github.com/brenob-dev">
@@ -107,7 +93,7 @@
 </p>
 
 <p align="center">
-  🟢 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
   <br><br>
-  <strong>💚 Sempre aprendendo, praticando e evoluindo!</strong>
+  <strong> Sempre aprendendo, praticando e evoluindo!</strong>
 </p>
